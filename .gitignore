@@ -1,0 +1,8 @@
+/rpm/BUILD/
+/rpm/BUILDROOT/
+/rpm/RPMS/
+/rpm/SRPMS/
+/out/
+/_compose/
+/_site/
+*.iso
