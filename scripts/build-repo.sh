@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 set -euo pipefail
 ROOT="$(cd "$(dirname "$0")/.." && pwd)"
-COMPOSE_DIR="${COMPOSE_DIR:-/var/tmp/codericos-packages-compose}"
+COMPOSE_DIR="${COMPOSE_DIR:-/var/tmp/coderic-packages-compose}"
 RPM_DIR="$COMPOSE_DIR/rpms"
 REPO_DIR="$COMPOSE_DIR/repo"
 PAGES_DIR="${PAGES_DIR:-$COMPOSE_DIR/pages}"
@@ -33,17 +33,17 @@ cat > "$PAGES_DIR/index.html" <<HTML
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>codericos-packages — repositorio DNF</title>
+<title>coderic-packages — repositorio DNF</title>
 </head>
 <body>
-<h1>codericos-packages</h1>
-<p>Canal DNF de paquetes propios de CodericOS sobre Fedora ${FEDORA_RELEASE}. No es la imagen ISO.</p>
+<h1>coderic-packages</h1>
+<p>Fuente de paquetes individuales y canal DNF de CodericOS sobre Fedora ${FEDORA_RELEASE}. No es la imagen ISO.</p>
 <ul>
 <li><a href="coderic.repo">coderic.repo</a> — definición del repositorio</li>
 <li><a href="${FEDORA_RELEASE}/${BASEARCH}/">${FEDORA_RELEASE}/${BASEARCH}/</a> — paquetes y metadatos</li>
 </ul>
-<p>baseurl: <code>https://oss.coderic.org/codericos-packages/${FEDORA_RELEASE}/\$basearch/</code></p>
-<p>Distro: <a href="https://github.com/Coderic/CodericOS">Coderic/CodericOS</a></p>
+<p>baseurl: <code>https://oss.coderic.org/coderic-packages/${FEDORA_RELEASE}/\$basearch/</code></p>
+<p>Metaproyecto distro: <a href="https://github.com/Coderic/CodericOS">Coderic/CodericOS</a></p>
 </body>
 </html>
 HTML
@@ -53,10 +53,10 @@ HTML
   echo '<head>'
   echo '<meta charset="utf-8">'
   echo '<meta name="viewport" content="width=device-width, initial-scale=1">'
-  echo "<title>codericos-packages ${FEDORA_RELEASE}/${BASEARCH}</title>"
+  echo "<title>coderic-packages ${FEDORA_RELEASE}/${BASEARCH}</title>"
   echo '</head>'
   echo '<body>'
-  echo "<h1>codericos-packages ${FEDORA_RELEASE}/${BASEARCH}</h1>"
+  echo "<h1>coderic-packages ${FEDORA_RELEASE}/${BASEARCH}</h1>"
   echo '<ul>'
   echo '<li><a href="repodata/repomd.xml">repodata/repomd.xml</a></li>'
   for rpm in "$ARCH_DIR"/*.rpm; do

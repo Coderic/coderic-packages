@@ -1,27 +1,31 @@
-# codericos-packages
+# coderic-packages
 
-Canal DNF de **paquetes propios** de [CodericOS](https://github.com/Coderic/CodericOS).
+Fuente de los **paquetes individuales** de [CodericOS](https://github.com/Coderic/CodericOS) y canal DNF publicado en GitHub Pages.
 
-Este repositorio no es la distribución ni la imagen ISO. Aquí viven los SPECS, SOURCES, scripts de construcción del repositorio y la publicación en GitHub Pages del índice DNF.
+Este repositorio no es la distribución ni la imagen ISO. Aquí viven los SPECS, SOURCES, scripts de construcción y la publicación del índice DNF. El metaproyecto de distro (kickstart, compose, verify, ediciones) vive en [Coderic/CodericOS](https://github.com/Coderic/CodericOS).
 
 ## Qué publica
 
-- `coderic-release` — identidad del sistema
-- `coderic-repos` — archivo `/etc/yum.repos.d/coderic.repo`
-- `coderic-logos` — wallpaper, logos de GDM/login y tema GRUB (assets mock hasta el diseño final)
+| Paquete | Rol | Copr (previsto) |
+| --- | --- | --- |
+| `coderic-release` | Identidad del sistema | `coderic-release` |
+| `coderic-repos` | Archivo `/etc/yum.repos.d/coderic.repo` | `coderic-repos` |
+| `coderic-logos` | Wallpaper, logos GDM/login y tema GRUB | `coderic-logos` |
 
-## URL del canal
+Layout Copr-ready: un árbol por paquete bajo `rpm/SPECS/` y `rpm/SOURCES/<paquete>/`. El mapeo paquete → paquete Copr es 1:1 (mismo nombre). En este ciclo no se despliega el proyecto Copr; el árbol y este README quedan listos para publicarlo.
+
+## URL del canal (GitHub Pages)
 
 ```
-https://oss.coderic.org/codericos-packages/45/$basearch/
+https://oss.coderic.org/coderic-packages/45/$basearch/
 ```
 
-Índice: [https://oss.coderic.org/codericos-packages/](https://oss.coderic.org/codericos-packages/)
+Índice: [https://oss.coderic.org/coderic-packages/](https://oss.coderic.org/coderic-packages/)
 
 ```ini
 [coderic]
 name=CodericOS — paquetes propios
-baseurl=https://oss.coderic.org/codericos-packages/45/$basearch/
+baseurl=https://oss.coderic.org/coderic-packages/45/$basearch/
 enabled=1
 gpgcheck=0
 ```
@@ -33,8 +37,8 @@ gpgcheck=0
 ./scripts/build-repo.sh
 ```
 
-La salida Pages queda en `$COMPOSE_DIR/pages` (por defecto `/var/tmp/codericos-packages-compose/pages`).
+La salida Pages queda en `$COMPOSE_DIR/pages` (por defecto `/var/tmp/coderic-packages-compose/pages`).
 
 ## Relación con la distro
 
-La ISO y el kickstart viven en [Coderic/CodericOS](https://github.com/Coderic/CodericOS). Este canal alimenta `dnf` con los RPM de marca propios.
+La ISO y el kickstart viven en el metaproyecto [Coderic/CodericOS](https://github.com/Coderic/CodericOS). Este canal alimenta `dnf` con los RPM de marca propios y será la fuente que se publique en Copr.
