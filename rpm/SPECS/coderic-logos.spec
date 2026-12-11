@@ -1,6 +1,6 @@
 Name:           coderic-logos
 Version:        45
-Release:        3
+Release:        4
 Summary:        Marca visual de Coderic OS (fondos, GDM, login, Plymouth, GRUB)
 License:        MIT
 URL:            https://github.com/Coderic/CodericOS
@@ -32,11 +32,10 @@ Conflicts:      fedora-logos
 Conflicts:      generic-logos
 
 %description
-Assets de marca de Coderic OS: wallpaper, logos de GDM y login, watermark
-de Plymouth (spinner/bgrt), tema charge mínimo y tema GRUB. Provee
-system-logos y desplaza el paquete de logos del SO base. Las rutas bajo
-/usr/share/coderic/ son estables; el diseño final reemplaza los
-archivos sin cambiar el empaquetado.
+Assets de marca de Coderic OS: wallpaper Workstation (hexágonos ámbar),
+isotipo oficial en GDM/login/Plymouth/GRUB. Provee system-logos y
+desplaza el paquete de logos del SO base. Rutas estables bajo
+/usr/share/coderic/.
 
 %prep
 cp -a %{SOURCE0} %{SOURCE1} %{SOURCE2} %{SOURCE3} %{SOURCE4} .
@@ -105,6 +104,8 @@ done
 /usr/share/plymouth/themes/charge/
 
 %changelog
+* Thu Dec 10 2026 Coderic <coderic@coderic.org> - 45-4
+- Wallpaper hexágonos 4K e isotipo oficial Coderic en GDM, Plymouth y GRUB
 * Thu Dec 10 2026 Coderic <coderic@coderic.org> - 45-3
 - Namespace coderic (paths, XML, gschema); display Coderic OS; Vendor Coderic Corporation
 * Thu Dec 10 2026 Coderic <coderic@coderic.org> - 45-2

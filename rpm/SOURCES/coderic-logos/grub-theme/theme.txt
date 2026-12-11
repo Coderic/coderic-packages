@@ -1,10 +1,10 @@
-# Coderic OS GRUB theme (mock)
-# Assets are placeholders; install paths stay stable for the final design.
+# Coderic OS GRUB theme
+# Brand assets from the Coderic isotipo; paths stay stable.
 
 desktop-image: "logo-grub.png"
 title-text: "Coderic OS"
-title-color: "#e6f4fa"
-message-color: "#e6f4fa"
+title-color: "#fafaf9"
+message-color: "#d6d3d1"
 terminal-box: "logo-grub.png"
 terminal-font: "Unifont Regular 16"
 
@@ -14,8 +14,8 @@ terminal-font: "Unifont Regular 16"
   top = 30%
   height = 40%
   item_font = "Unifont Regular 16"
-  item_color = "#e6f4fa"
-  selected_item_color = "#ffffff"
+  item_color = "#d6d3d1"
+  selected_item_color = "#fea032"
   item_height = 28
   item_padding = 8
   item_spacing = 4
