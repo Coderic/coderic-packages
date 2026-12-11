@@ -1,6 +1,6 @@
 Name:           coderic-release
 Version:        45
-Release:        15
+Release:        16
 Summary:        Identidad de CodericOS Workstation
 License:        MIT
 URL:            https://github.com/Coderic/CodericOS
@@ -31,6 +31,8 @@ install -D -m 0644 os-release %{buildroot}/usr/lib/os-release
 /usr/lib/os-release
 
 %changelog
+* Thu Dec 10 2026 Coderic <coderic@coderic.org> - 45-16
+- ID y DEFAULT_HOSTNAME pasan a coderic (namespace de la casa)
 * Thu Dec 10 2026 Coderic <coderic@coderic.org> - 45-15
 - Provides identity 45-13 y 45-14 para compose con netinst
 * Thu Dec 10 2026 Coderic <coderic@coderic.org> - 45-14
