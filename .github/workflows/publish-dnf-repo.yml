@@ -31,7 +31,7 @@ jobs:
             -w /work \
             -e COMPOSE_DIR=/work/out/compose \
             fedora:45 \
-            bash -lc 'dnf -y install rpm-build createrepo_c && ./scripts/build-rpms.sh && ./scripts/build-repo.sh'
+            bash -lc 'dnf -y install rpm-build createrepo_c ImageMagick && ./scripts/build-rpms.sh && ./scripts/build-repo.sh'
 
       - name: Deploy to gh-pages
         uses: peaceiris/actions-gh-pages@v4
