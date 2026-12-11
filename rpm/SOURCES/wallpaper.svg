@@ -1,24 +1,42 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 3840 2160" width="3840" height="2160">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 3840 2160" role="img" aria-labelledby="coderic-wp-title coderic-wp-desc" focusable="false">
+  <title id="coderic-wp-title">Coderic OS</title>
+  <desc id="coderic-wp-desc">Campo de hexágonos ámbar sobre superficie neutra con el isotipo Coderic.</desc>
   <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="#003d5c"/>
-      <stop offset="55%" stop-color="#006699"/>
-      <stop offset="100%" stop-color="#004d73"/>
+    <linearGradient id="wp-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#1a1512"/>
+      <stop offset="45%" stop-color="#2a2118"/>
+      <stop offset="100%" stop-color="#12100e"/>
     </linearGradient>
-    <linearGradient id="hexFill" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0%" stop-color="#4db3e6"/>
-      <stop offset="50%" stop-color="#1a8fc2"/>
-      <stop offset="100%" stop-color="#006699"/>
+    <linearGradient id="hex-cap" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#fec963"/>
+      <stop offset="55%" stop-color="#fea032"/>
+      <stop offset="100%" stop-color="#fe7b05"/>
+    </linearGradient>
+    <linearGradient id="iso-metal" x1="0" x2="0" y1="0" y2="1">
+      <stop offset="0%" stop-color="hsl(0,0%,58%)"/>
+      <stop offset="47%" stop-color="hsl(0,0%,80%)"/>
+      <stop offset="53%" stop-color="hsl(0,0%,38%)"/>
+      <stop offset="100%" stop-color="hsl(0,0%,58%)"/>
+    </linearGradient>
+    <linearGradient id="iso-brand" x1="0" x2="0" y1="0" y2="1">
+      <stop offset="0%" stop-color="#fec963"/>
+      <stop offset="50%" stop-color="#fea032"/>
+      <stop offset="100%" stop-color="#fe7b05"/>
     </linearGradient>
   </defs>
-  <rect width="3840" height="2160" fill="url(#bg)"/>
-  <g transform="translate(1920,1080)" opacity="0.92">
-    <polygon points="0,-320 277,-160 277,160 0,320 -277,160 -277,-160"
-             fill="url(#hexFill)" stroke="#e6f4fa" stroke-width="18" stroke-linejoin="round"/>
+  <rect width="3840" height="2160" fill="url(#wp-bg)"/>
+  <g fill="url(#hex-cap)" opacity="0.55" transform="translate(1920 980)">
+    <polygon points="0,-140 121,-70 121,70 0,140 -121,70 -121,-70"/>
+    <polygon points="-260,-40 -139,30 -139,170 -260,240 -381,170 -381,30" opacity="0.7"/>
+    <polygon points="260,-40 381,30 381,170 260,240 139,170 139,30" opacity="0.7"/>
+    <polygon points="-130,160 -9,230 -9,370 -130,440 -251,370 -251,230" opacity="0.45"/>
+    <polygon points="130,160 251,230 251,370 130,440 9,370 9,230" opacity="0.45"/>
+    <polygon points="0,-360 121,-290 121,-150 0,-80 -121,-150 -121,-290" opacity="0.4"/>
   </g>
-  <text x="1920" y="1680" text-anchor="middle"
-        font-family="sans-serif" font-size="96" font-weight="600"
-        fill="#e6f4fa">Coderic OS</text>
-
+  <g transform="translate(3520 1860)">
+    <rect x="-130" y="-130" width="260" height="260" rx="36" fill="#0c0a09" fill-opacity="0.72"/>
+    <g transform="translate(-90 -90) scale(0.66)">
+      <polygon points="150,15 258,77 258,202 150,265 42,202 42,77" fill="url(#iso-brand)" stroke="url(#iso-metal)" stroke-width="15" stroke-linecap="round" transform="translate(-10)"/>
+    </g>
+  </g>
 </svg>
