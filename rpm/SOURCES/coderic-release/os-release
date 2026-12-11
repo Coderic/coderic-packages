@@ -1,6 +1,6 @@
 NAME="CodericOS"
 VERSION="45 (Workstation)"
-ID=codericos
+ID=coderic
 ID_LIKE=fedora
 VERSION_ID=45
 PLATFORM_ID="platform:f45"
@@ -10,6 +10,6 @@ HOME_URL="https://coderic.dev/"
 DOCUMENTATION_URL="https://github.com/Coderic/CodericOS"
 SUPPORT_URL="https://coderic.dev/"
 BUG_REPORT_URL="https://github.com/Coderic/CodericOS/issues"
-DEFAULT_HOSTNAME="codericos"
+DEFAULT_HOSTNAME="coderic"
 VARIANT="Workstation"
 VARIANT_ID=workstation
