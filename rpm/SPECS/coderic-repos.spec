@@ -1,6 +1,6 @@
 Name:           coderic-repos
 Version:        45
-Release:        14
+Release:        15
 Summary:        Repositorios de CodericOS
 License:        MIT
 URL:            https://github.com/Coderic/CodericOS
@@ -21,5 +21,7 @@ install -D -m 0644 coderic.repo %{buildroot}/etc/yum.repos.d/coderic.repo
 /etc/yum.repos.d/coderic.repo
 
 %changelog
+* Thu Dec 10 2026 Coderic <coderic@coderic.org> - 45-15
+- Alineado con coderic-release 45-15
 * Thu Dec 10 2026 Coderic <coderic@coderic.org> - 45-14
 - Hello World Workstation
