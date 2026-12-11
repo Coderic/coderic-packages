@@ -10,7 +10,7 @@ Este repositorio no es la distribución ni la imagen ISO. Aquí viven los SPECS,
 | --- | --- | --- |
 | `coderic-release` | Identidad del sistema | `coderic-release` |
 | `coderic-repos` | Archivo `/etc/yum.repos.d/coderic.repo` | `coderic-repos` |
-| `coderic-logos` | Wallpaper, logos GDM/login y tema GRUB | `coderic-logos` |
+| `coderic-logos` | Wallpaper, GDM watermark, Plymouth spinner, login y GRUB; provee `system-logos` y desplaza el paquete de logos del SO base | `coderic-logos` |
 
 Layout Copr-ready: un árbol por paquete bajo `rpm/SPECS/` y `rpm/SOURCES/<paquete>/`. El mapeo paquete → paquete Copr es 1:1 (mismo nombre). En este ciclo no se despliega el proyecto Copr; el árbol y este README quedan listos para publicarlo.
 
