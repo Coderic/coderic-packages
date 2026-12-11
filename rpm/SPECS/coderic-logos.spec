@@ -1,9 +1,10 @@
 Name:           coderic-logos
 Version:        45
-Release:        2
-Summary:        Marca visual de CodericOS (fondos, GDM, login, Plymouth, GRUB)
+Release:        3
+Summary:        Marca visual de Coderic OS (fondos, GDM, login, Plymouth, GRUB)
 License:        MIT
 URL:            https://github.com/Coderic/CodericOS
+Vendor:         Coderic Corporation
 BuildArch:      noarch
 Source0:        wallpaper.svg
 Source1:        wallpaper.png
@@ -12,9 +13,9 @@ Source3:        logo-gdm.png
 Source4:        logo-login.svg
 Source5:        logo-login.png
 Source6:        logo-grub.png
-Source7:        codericos.xml
+Source7:        coderic.xml
 Source8:        theme.txt
-Source9:        zz60-codericos-background.gschema.override
+Source9:        zz60-coderic-background.gschema.override
 Source10:       plymouth-watermark.png
 Source11:       system-gdm-logo.png
 Source12:       system-logo-white.png
@@ -31,10 +32,10 @@ Conflicts:      fedora-logos
 Conflicts:      generic-logos
 
 %description
-Assets de marca de CodericOS: wallpaper, logos de GDM y login, watermark
+Assets de marca de Coderic OS: wallpaper, logos de GDM y login, watermark
 de Plymouth (spinner/bgrt), tema charge mínimo y tema GRUB. Provee
 system-logos y desplaza el paquete de logos del SO base. Las rutas bajo
-/usr/share/codericos/ son estables; el diseño final reemplaza los
+/usr/share/coderic/ son estables; el diseño final reemplaza los
 archivos sin cambiar el empaquetado.
 
 %prep
@@ -43,18 +44,18 @@ cp -a %{SOURCE5} %{SOURCE6} %{SOURCE7} %{SOURCE8} %{SOURCE9} .
 cp -a %{SOURCE10} %{SOURCE11} %{SOURCE12} %{SOURCE13} %{SOURCE14} .
 
 %install
-install -D -m 0644 wallpaper.svg %{buildroot}/usr/share/backgrounds/codericos/wallpaper.svg
-install -D -m 0644 wallpaper.png %{buildroot}/usr/share/backgrounds/codericos/wallpaper.png
-install -D -m 0644 codericos.xml %{buildroot}/usr/share/gnome-background-properties/codericos.xml
-install -D -m 0644 logo-gdm.svg %{buildroot}/usr/share/codericos/pixmaps/logo-gdm.svg
-install -D -m 0644 logo-gdm.png %{buildroot}/usr/share/codericos/pixmaps/logo-gdm.png
-install -D -m 0644 logo-login.svg %{buildroot}/usr/share/codericos/pixmaps/logo-login.svg
-install -D -m 0644 logo-login.png %{buildroot}/usr/share/codericos/pixmaps/logo-login.png
-install -D -m 0644 logo-grub.png %{buildroot}/usr/share/codericos/pixmaps/logo-grub.png
-install -D -m 0644 theme.txt %{buildroot}/usr/share/grub/themes/codericos/theme.txt
-install -D -m 0644 logo-grub.png %{buildroot}/usr/share/grub/themes/codericos/logo-grub.png
-install -D -m 0644 zz60-codericos-background.gschema.override \
-  %{buildroot}/usr/share/glib-2.0/schemas/zz60-codericos-background.gschema.override
+install -D -m 0644 wallpaper.svg %{buildroot}/usr/share/backgrounds/coderic/wallpaper.svg
+install -D -m 0644 wallpaper.png %{buildroot}/usr/share/backgrounds/coderic/wallpaper.png
+install -D -m 0644 coderic.xml %{buildroot}/usr/share/gnome-background-properties/coderic.xml
+install -D -m 0644 logo-gdm.svg %{buildroot}/usr/share/coderic/pixmaps/logo-gdm.svg
+install -D -m 0644 logo-gdm.png %{buildroot}/usr/share/coderic/pixmaps/logo-gdm.png
+install -D -m 0644 logo-login.svg %{buildroot}/usr/share/coderic/pixmaps/logo-login.svg
+install -D -m 0644 logo-login.png %{buildroot}/usr/share/coderic/pixmaps/logo-login.png
+install -D -m 0644 logo-grub.png %{buildroot}/usr/share/coderic/pixmaps/logo-grub.png
+install -D -m 0644 theme.txt %{buildroot}/usr/share/grub/themes/coderic/theme.txt
+install -D -m 0644 logo-grub.png %{buildroot}/usr/share/grub/themes/coderic/logo-grub.png
+install -D -m 0644 zz60-coderic-background.gschema.override \
+  %{buildroot}/usr/share/glib-2.0/schemas/zz60-coderic-background.gschema.override
 
 # Rutas que consumen GDM / background-logo / pixmaps del escritorio.
 install -D -m 0644 logo-gdm.svg %{buildroot}/usr/share/fedora-logos/fedora_lightbackground.svg
@@ -86,11 +87,11 @@ done
 
 %files
 /etc/favicon.png
-/usr/share/backgrounds/codericos/
-/usr/share/gnome-background-properties/codericos.xml
-/usr/share/codericos/pixmaps/
-/usr/share/grub/themes/codericos/
-/usr/share/glib-2.0/schemas/zz60-codericos-background.gschema.override
+/usr/share/backgrounds/coderic/
+/usr/share/gnome-background-properties/coderic.xml
+/usr/share/coderic/pixmaps/
+/usr/share/grub/themes/coderic/
+/usr/share/glib-2.0/schemas/zz60-coderic-background.gschema.override
 /usr/share/fedora-logos/
 /usr/share/pixmaps/fedora-gdm-logo.png
 /usr/share/pixmaps/system-logo-white.png
@@ -104,6 +105,8 @@ done
 /usr/share/plymouth/themes/charge/
 
 %changelog
+* Thu Dec 10 2026 Coderic <coderic@coderic.org> - 45-3
+- Namespace coderic (paths, XML, gschema); display Coderic OS; Vendor Coderic Corporation
 * Thu Dec 10 2026 Coderic <coderic@coderic.org> - 45-2
 - Sustituye system-logos: GDM watermark, Plymouth spinner y pixmaps Coderic
 * Thu Dec 10 2026 Coderic <coderic@coderic.org> - 45-1

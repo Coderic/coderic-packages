@@ -1,10 +1,10 @@
-NAME="CodericOS"
+NAME="Coderic OS"
 VERSION="45 (Workstation)"
 ID=coderic
 ID_LIKE=fedora
 VERSION_ID=45
 PLATFORM_ID="platform:f45"
-PRETTY_NAME="CodericOS 45 (Workstation)"
+PRETTY_NAME="Coderic OS 45 (Workstation)"
 ANSI_COLOR="0;38;2;0;102;153"
 HOME_URL="https://coderic.dev/"
 DOCUMENTATION_URL="https://github.com/Coderic/CodericOS"

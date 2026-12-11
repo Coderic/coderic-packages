@@ -24,7 +24,7 @@ https://oss.coderic.org/coderic-packages/45/$basearch/
 
 ```ini
 [coderic]
-name=CodericOS — paquetes propios
+name=Coderic OS — paquetes propios
 baseurl=https://oss.coderic.org/coderic-packages/45/$basearch/
 enabled=1
 gpgcheck=0

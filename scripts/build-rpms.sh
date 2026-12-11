@@ -15,10 +15,10 @@ cp -a "$LOGOS_SRC/mock/logo-gdm.png" "$TOP/SOURCES/logo-gdm.png"
 cp -a "$LOGOS_SRC/mock/logo-login.svg" "$TOP/SOURCES/logo-login.svg"
 cp -a "$LOGOS_SRC/mock/logo-login.png" "$TOP/SOURCES/logo-login.png"
 cp -a "$LOGOS_SRC/mock/logo-grub.png" "$TOP/SOURCES/logo-grub.png"
-cp -a "$LOGOS_SRC/gnome-background-properties/codericos.xml" "$TOP/SOURCES/codericos.xml"
+cp -a "$LOGOS_SRC/gnome-background-properties/coderic.xml" "$TOP/SOURCES/coderic.xml"
 cp -a "$LOGOS_SRC/grub-theme/theme.txt" "$TOP/SOURCES/theme.txt"
-cp -a "$LOGOS_SRC/zz60-codericos-background.gschema.override" \
-  "$TOP/SOURCES/zz60-codericos-background.gschema.override"
+cp -a "$LOGOS_SRC/zz60-coderic-background.gschema.override" \
+  "$TOP/SOURCES/zz60-coderic-background.gschema.override"
 # Derivados para rutas de GDM / Plymouth (tamaños del consumidor del SO base).
 magick "$LOGOS_SRC/mock/logo-gdm.png" -resize 160x160 \
   "$TOP/SOURCES/plymouth-watermark.png"
