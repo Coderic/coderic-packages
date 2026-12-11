@@ -1,9 +1,10 @@
 Name:           coderic-release
 Version:        45
-Release:        16
-Summary:        Identidad de CodericOS Workstation
+Release:        17
+Summary:        Identidad de Coderic OS Workstation
 License:        MIT
 URL:            https://github.com/Coderic/CodericOS
+Vendor:         Coderic Corporation
 BuildArch:      noarch
 Source0:        os-release
 
@@ -18,8 +19,9 @@ Obsoletes:      fedora-release-identity-workstation < 46
 Conflicts:      fedora-release-identity-workstation
 
 %description
-Identidad de CodericOS Workstation. Distribución basada en Fedora,
-diseñada para desarrolladores. Vida en Coderic Development.
+Identidad de Coderic OS Workstation (Vendor: Coderic Corporation).
+Distribución basada en Fedora, diseñada para desarrolladores. Vida en
+Coderic Development.
 
 %prep
 cp -a %{SOURCE0} .
@@ -31,6 +33,8 @@ install -D -m 0644 os-release %{buildroot}/usr/lib/os-release
 /usr/lib/os-release
 
 %changelog
+* Thu Dec 10 2026 Coderic <coderic@coderic.org> - 45-17
+- NAME/PRETTY_NAME Coderic OS; Vendor Coderic Corporation
 * Thu Dec 10 2026 Coderic <coderic@coderic.org> - 45-16
 - ID y DEFAULT_HOSTNAME pasan a coderic (namespace de la casa)
 * Thu Dec 10 2026 Coderic <coderic@coderic.org> - 45-15

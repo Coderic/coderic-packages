@@ -2,8 +2,8 @@
 <!DOCTYPE wallpapers SYSTEM "gnome-wp-list.dtd">
 <wallpapers>
   <wallpaper deleted="false">
-    <name>CodericOS</name>
-    <filename>/usr/share/backgrounds/codericos/wallpaper.png</filename>
+    <name>Coderic OS</name>
+    <filename>/usr/share/backgrounds/coderic/wallpaper.png</filename>
     <options>zoom</options>
     <shade_type>solid</shade_type>
     <pcolor>#006699</pcolor>

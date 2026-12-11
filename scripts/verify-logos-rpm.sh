@@ -12,8 +12,9 @@ echo "Verificando $RPM"
 rpm -qp --provides "$RPM" | grep -q '^system-logos '
 rpm -qp --provides "$RPM" | grep -q '^fedora-logos '
 rpm -qp --conflicts "$RPM" | grep -q 'fedora-logos'
-rpm -qlp "$RPM" | grep -q '/usr/share/codericos/pixmaps/logo-gdm.svg'
+rpm -qlp "$RPM" | grep -q '/usr/share/coderic/pixmaps/logo-gdm.svg'
 rpm -qlp "$RPM" | grep -q '/usr/share/plymouth/themes/spinner/watermark.png'
-rpm -qlp "$RPM" | grep -q 'zz60-codericos-background.gschema.override'
+rpm -qlp "$RPM" | grep -q 'zz60-coderic-background.gschema.override'
 rpm -qlp "$RPM" | grep -q '/usr/share/pixmaps/fedora-gdm-logo.png'
+rpm -qlp "$RPM" | grep -q '/usr/share/gnome-background-properties/coderic.xml'
 echo "coderic-logos branding OK"

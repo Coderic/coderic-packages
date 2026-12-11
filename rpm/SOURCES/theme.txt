@@ -1,8 +1,8 @@
-# CodericOS GRUB theme (mock)
+# Coderic OS GRUB theme (mock)
 # Assets are placeholders; install paths stay stable for the final design.
 
 desktop-image: "logo-grub.png"
-title-text: "CodericOS"
+title-text: "Coderic OS"
 title-color: "#e6f4fa"
 message-color: "#e6f4fa"
 terminal-box: "logo-grub.png"

@@ -37,7 +37,7 @@ cat > "$PAGES_DIR/index.html" <<HTML
 </head>
 <body>
 <h1>coderic-packages</h1>
-<p>Fuente de paquetes individuales y canal DNF de CodericOS sobre Fedora ${FEDORA_RELEASE}. No es la imagen ISO.</p>
+<p>Fuente de paquetes individuales y canal DNF de Coderic OS sobre Fedora ${FEDORA_RELEASE}. No es la imagen ISO.</p>
 <ul>
 <li><a href="coderic.repo">coderic.repo</a> — definición del repositorio</li>
 <li><a href="${FEDORA_RELEASE}/${BASEARCH}/">${FEDORA_RELEASE}/${BASEARCH}/</a> — paquetes y metadatos</li>
