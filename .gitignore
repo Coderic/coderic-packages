@@ -2,6 +2,14 @@
 /rpm/BUILDROOT/
 /rpm/RPMS/
 /rpm/SRPMS/
+# Copias planas y derivados que genera scripts/build-rpms.sh
+/rpm/SOURCES/*.png
+/rpm/SOURCES/*.svg
+/rpm/SOURCES/*.xml
+/rpm/SOURCES/*.txt
+/rpm/SOURCES/*.override
+/rpm/SOURCES/os-release
+/rpm/SOURCES/coderic.repo
 /out/
 /_compose/
 /_site/
